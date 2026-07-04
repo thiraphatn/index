@@ -1,0 +1,337 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+
+    background:url("background.jpg") center center/cover no-repeat fixed;
+    background-color:#0d0d0d;
+
+    color:white;
+}
+
+/* Header */
+
+header{
+    padding:30px;
+    text-align:center;
+}
+
+.neon-box{
+
+    display:inline-block;
+
+    padding:20px 60px;
+
+    font-size:40px;
+    font-weight:bold;
+
+    color:white;
+
+    border-radius:20px;
+
+    background:rgba(0,0,0,.55);
+
+    border:3px solid white;
+
+    animation:rgbBorder 5s linear infinite;
+
+    box-shadow:
+    0 0 20px red,
+    0 0 30px blue,
+    0 0 40px lime;
+
+}
+
+/* Layout */
+
+section{
+
+    display:flex;
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+/* Menu */
+
+nav{
+
+    width:260px;
+
+    background:rgba(0,0,0,.55);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    border:2px solid white;
+
+    animation:rgbBorder 5s linear infinite;
+
+}
+
+nav ul{
+
+    list-style:none;
+
+}
+
+nav li{
+
+    margin:15px 0;
+
+}
+
+nav a{
+
+    display:block;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:20px;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    background:white;
+
+    color:black;
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 20px white;
+
+}
+
+/* Article */
+
+article{
+
+    flex:1;
+
+    padding:30px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:25px;
+
+    border:2px solid white;
+
+    animation:rgbBorder 5s linear infinite;
+
+}
+
+/* Title */
+
+#title{
+
+    margin-bottom:20px;
+
+    font-size:40px;
+
+    text-shadow:
+
+    0 0 10px cyan,
+
+    0 0 20px magenta,
+
+    0 0 30px yellow;
+
+}
+
+/* Image */
+
+#friendImage{
+
+    width:300px;
+
+    height:400px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:4px solid white;
+
+    animation:rgbBorder 5s linear infinite;
+
+    box-shadow:
+
+    0 0 20px cyan,
+
+    0 0 30px magenta,
+
+    0 0 40px lime;
+
+}
+
+/* Aside */
+
+aside{
+
+    margin-top:25px;
+
+    padding:20px;
+
+    background:rgba(0,0,0,.35);
+
+    border-radius:15px;
+
+    border:2px solid white;
+
+    animation:rgbBorder 5s linear infinite;
+
+}
+
+#text1{
+
+    font-size:28px;
+
+    color:white;
+
+    text-shadow:
+
+    0 0 10px white,
+
+    0 0 20px cyan;
+
+}
+
+/* Footer */
+
+footer{
+
+    margin:20px;
+
+    padding:20px;
+
+    text-align:center;
+
+    background:rgba(0,0,0,.55);
+
+    border-radius:20px;
+
+    border:2px solid white;
+
+    animation:rgbBorder 5s linear infinite;
+
+}
+
+footer p{
+
+    font-size:40px;
+
+}
+
+/* RGB Animation */
+
+@keyframes rgbBorder{
+
+0%{
+
+border-color:red;
+
+box-shadow:0 0 20px red;
+
+}
+
+20%{
+
+border-color:orange;
+
+box-shadow:0 0 20px orange;
+
+}
+
+40%{
+
+border-color:yellow;
+
+box-shadow:0 0 20px yellow;
+
+}
+
+60%{
+
+border-color:lime;
+
+box-shadow:0 0 20px lime;
+
+}
+
+80%{
+
+border-color:cyan;
+
+box-shadow:0 0 20px cyan;
+
+}
+
+100%{
+
+border-color:magenta;
+
+box-shadow:0 0 20px magenta;
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:800px){
+
+section{
+
+flex-direction:column;
+
+}
+
+nav{
+
+width:100%;
+
+}
+
+#friendImage{
+
+width:220px;
+
+height:300px;
+
+}
+
+.neon-box{
+
+font-size:28px;
+
+padding:15px;
+
+}
+
+#title{
+
+font-size:30px;
+
+}
+
+}
